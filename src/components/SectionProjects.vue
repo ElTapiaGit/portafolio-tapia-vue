@@ -43,7 +43,7 @@ const projects = ref([
         description: 'Facilita la gestion de rutinas y planes de alimentacion entre instructores y alumnos, incluyendo historial de progreso y alertas.',
         role: 'Desarrollador Frontend y Backend',
         technologies: ['Flutter', 'Node.js', 'MongoDB'],
-        imageUrl: '/asset/images/proyect-gym.png',
+        imageUrl: '/asset/images/proyect-gym.webp',
         repoUrl: 'https://github.com/ElTapiaGit/FrontendFlutter',
         status: 'En desarrollo'
     },
@@ -52,7 +52,7 @@ const projects = ref([
         description: 'Chat con retos aleatorios (ej. "solo emojis") para fomentar la interacción de forma lúdica y divertida.',
         role: 'Desarrollador Full Stack',
         technologies: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'PostgreSQL', 'WebSocket'],
-        imageUrl: '/asset/images/proyect-chat.png',
+        imageUrl: '/asset/images/proyect-chat.webp',
         repoUrl: 'https://github.com/ElTapiaGit/FrontendFlutter',
         status: 'En desarrollo'
     },
@@ -61,7 +61,7 @@ const projects = ref([
         description: 'API RESTful para sistema de punto de venta con control de stock, ventas y autenticación de usuarios por roles.',
         role: 'Desarrollador Backend',
         technologies: ['Node.js', 'Express', 'PostgreSQL', 'JWT'],
-        imageUrl: '/asset/images/proyect-api.png', 
+        imageUrl: '/asset/images/proyect-api.webp', 
         repoUrl: 'https://github.com/ElTapiaGit/tu-repo-backend', 
         status: 'Pruebas Finales'
     },
@@ -70,7 +70,7 @@ const projects = ref([
         description: 'Interfaz de usuario en Vue.js para consumir la API del POS, permitiendo gestionar inventario y realizar ventas.',
         role: 'Desarrollador Frontend',
         technologies: ['Vue.js', 'TailwindCSS', 'Pinia'], 
-        imageUrl: '/asset/images/proyect-frontend.png',
+        imageUrl: '/asset/images/proyect-frontend.webp',
         repoUrl: 'https://github.com/ElTapiaGit/tu-repo-frontend', 
         status: 'En desarrollo'
     }

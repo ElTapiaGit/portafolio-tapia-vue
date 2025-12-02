@@ -69,7 +69,7 @@ const enviarFormulario = async () => {
 </script>
 
 <template>
-    <footer id="contacto" class="bg-dark text-gray-300 py-16 md:py-24 overflow-hidden">
+    <footer id="contacto" class="bg-dark text-gray-300 py-14 md:py-18 overflow-hidden">
     
         <div class="container mx-auto px-4">
 

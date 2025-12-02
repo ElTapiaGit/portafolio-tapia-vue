@@ -2,7 +2,7 @@
 
 </script>
 <template>
-    <section id="experiencia" class="bg-secondary py-16 md:py-24 overflow-hidden">
+    <section id="experiencia" class="bg-secondary py-16 md:py-22 overflow-hidden">
         <div class="container mx-auto px-4">
             <div class="text-center" data-aos="fade-up">
                 <h2 class="text-3xl md:text-4xl font-bold text-dark">Experiencia Profesional</h2>
@@ -18,7 +18,7 @@
                 data-aos-delay="100"
             >
                 <div class="w-full md:w-1/2">
-                    <img src="/asset/images/experiencia.png" alt="Sistema de inventario" class="w-full h-full object-cover">
+                    <img src="/asset/images/experiencia.webp" alt="Sistema de inventario" class="w-full h-full object-cover">
                 </div>
 
                 <div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center">

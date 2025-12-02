@@ -24,11 +24,11 @@
                     <p class="text-dark-secondary leading-relaxed">
                         Soy Ingeniero en Sistemas egresado de la Universidad Latinoamericana, 
                         con una pasión innata por la tecnología desde niño. 
-                        Hoy canalizo esa pasión en el desarrollo de **soluciones funcionales** y centradas en el usuario.
+                        Hoy canalizo esa pasión en el desarrollo de <strong>soluciones funcionales</strong> y centradas en el usuario.
                     </p>
                     <p class="text-dark-secondary leading-relaxed mt-4">
                         Mi experiencia en proyectos reales me ha permitido adaptarme a distintos entornos, 
-                        trabajar directamente con clientes y entregar resultados que generan **valor y confianza**.
+                        trabajar directamente con clientes y entregar resultados que generan <strong>valor y confianza</strong>.
                     </p>
                 </div>
 
@@ -41,12 +41,12 @@
                         Mi Perfil
                     </h3>
                     <p class="text-dark-secondary leading-relaxed">
-                        Me especializo en **Desarrollo Full Stack** y estoy encaminado hacia la seguridad informática. 
+                        Me especializo en <strong>Desarrollo Full Stack</strong> y estoy encaminado hacia la seguridad informática. 
                         Me considero una persona responsable, colaborativa y con gran adaptabilidad a nuevos entornos.
                     </p>
                     <p class="text-dark-secondary leading-relaxed mt-4">
                         Me gusta aprender constantemente y trabajar en proyectos que tengan un impacto real.
-                        Mi objetivo es simple: **resolver problemas complejos** con código limpio y eficiente.
+                        Mi objetivo es simple: <strong>resolver problemas complejos</strong> con código limpio y eficiente.
                     </p>
                 </div>
             </div>

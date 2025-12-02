@@ -3,7 +3,7 @@
     <section id="perfil" class="container mx-auto px-4 py-16 md:py-24 overflow-hidden">
         <div class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
             <div class="w-full md:w-2/5 flex justify-center relative" data-aos="fade-zoom" data-aos-delay="200">
-                <img src="/asset/images/perfil-remove.png" alt="Perfil" 
+                <img src="/asset/images/perfil-remove.webp" alt="Perfil" 
                     class="max-w-xs w-full h-auto object-cover rounded-full shadow-xl border-8 border-white"
                 >
 
@@ -58,7 +58,7 @@
                     </a>
 
                     <a 
-                        href="/asset/docs/cv-JhonTapia.pdf" 
+                        href="/asset/docs/cv-Jhon-Tapia.pdf" 
                         target="_blank" 
                         class="ml-4 px-6 py-3 bg-primary text-white font-bold rounded-lg shadow-md hover:bg-primary-hover transition-all duration-300 transform hover:scale-105"
                     >

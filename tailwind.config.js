@@ -5,6 +5,25 @@ export default {
     "./src/**/*.{vue,js,ts,jsx,tsx}",
   ],
   theme: {
+    //para controlar la visualizacion en pantallas
+    container: {
+      center: true, //centrara el contenedor automaticamente
+      padding: {
+        DEFAULT:  '1rem',
+        sm: '2rem',
+        lg: '4rem',
+        xl: '5rem',
+        '2xl': '6rem',
+      },
+      // Aquí está la magia: Redefinimos los límites
+      screens: {
+        sm: '640px',
+        md: '768px',
+        lg: '1024px',
+        xl: '1280px', // <-- Este será tu ANCHO MÁXIMO
+        '2xl': '1280px', // <-- TRUCO: Aunque la pantalla sea 2xl, se queda en tamaño xl
+      },
+    },
     extend: {
       // paleta de colores
       colors: {
