@@ -7,19 +7,20 @@ const techColorMap = {
     'Node.js': 'bg-green-100 text-green-800',
     'MongoDB': 'bg-green-100 text-green-800',
     'Vue.js': 'bg-green-100 text-green-800',
+    'Clean Arch': 'bg-teal-100 text-teal-800',
 
     // Azules
     'Flutter': 'bg-blue-100 text-blue-800',
+    'Dart': 'bg-sky-100 text-sky-800',
     'CSS': 'bg-blue-100 text-blue-800',
     'PostgreSQL': 'bg-blue-100 text-blue-800',
     'MySQL': 'bg-blue-100 text-blue-800',
-    'React': 'bg-blue-100 text-blue-800', 
     
     // Amarillos/Naranjas
     'JavaScript': 'bg-yellow-100 text-yellow-800',
     'HTML': 'bg-orange-100 text-orange-800',
     'JWT': 'bg-orange-100 text-orange-800',
-    'Firebase': 'bg-orange-100 text-orange-800',
+    'Hive': 'bg-orange-100 text-orange-800',
 
     // Rojos/Rosas
     'Laravel': 'bg-red-100 text-red-800',
@@ -33,7 +34,6 @@ const techColorMap = {
     'WebSocket': 'bg-gray-100 text-gray-800',
     'Express': 'bg-gray-100 text-gray-800',
     'Figma': 'bg-pink-100 text-pink-800',
-    'SQLite': 'bg-gray-100 text-gray-800',
     
     'default': 'bg-gray-100 text-gray-800' 
 }
@@ -41,14 +41,14 @@ const techColorMap = {
 // definimos los proyectos en array
 const projects = ref([
     {
-        title: 'Finance Local - Finanzas Personales', // ¡NUEVO PROYECTO!
-        description: 'App móvil offline-first para control de gastos e ingresos. Incluye análisis de datos con Firebase y gráficos estadísticos en tiempo real.',
-        role: 'Desarrollador Móvil (Flutter)',
-        technologies: ['Flutter', 'SQLite', 'Firebase'],
-        imageUrl: '/asset/images/proyect-finance.png', // Asegúrate de guardar la imagen generada aquí
-        repoUrl: 'https://github.com/ElTapiaGit/FinanceLocal', // ¡SUBELO A GITHUB!
+        title: 'Finance Local - Finanzas Personales', 
+        description: 'Aplicación "Offline First" de alto rendimiento. Gestiona finanzas con privacidad total usando base de datos NoSQL (Hive) y Clean Architecture para un código escalable y robusto.',
+        role: 'Desarrollador Móvil',
+        technologies: ['Flutter', 'Dart', 'Hive', 'Clean Arch'],
+        imageUrl: '/asset/images/proyect-finance.png', 
+        repoUrl: 'https://github.com/ElTapiaGit/finance-local-app.git', 
         demoUrl: '#', // Pondremos el link de Play Store aquí cuando esté lista
-        status: 'Beta en Play Store'
+        status: 'Google Play Store'
     },
     {
         title: 'App Movil de Gestion de Entrenamientos',
