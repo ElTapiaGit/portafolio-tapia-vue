@@ -5,7 +5,7 @@ import { ref } from 'vue'
 const techColorMap = {
   // Verdes
   'Node.js': 'bg-green-100 text-green-800',
-  MongoDB: 'bg-green-100 text-green-800',
+  'MongoDB': 'bg-green-100 text-green-800',
   'Vue.js': 'bg-green-100 text-green-800',
   'Clean Arch': 'bg-teal-100 text-teal-800',
 
@@ -48,7 +48,7 @@ const projects = ref([
     technologies: ['Flutter', 'Dart', 'Hive', 'Clean Arch'],
     imageUrl: '/asset/images/proyect-finance.webp',
     repoUrl: 'https://github.com/ElTapiaGit/finance-local-app.git',
-    demoUrl: '#', // Pondremos el link de Play Store aquí cuando esté lista
+    demoUrl: 'https://play.google.com/store/apps/details?id=com.eltapiadev.finances&pcampaignid=web_share', 
     status: 'Google Play Store',
   },
   {

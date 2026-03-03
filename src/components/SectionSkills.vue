@@ -9,6 +9,7 @@ const categories = [
 
 const techSkills = [
     //Frontend
+    { name: 'Vue.js', file: 'Vue.js.svg', category: 'frontend' },
     { name: 'HTML', file: 'html.svg', category: 'frontend' },
     { name: 'CSS', file: 'css.svg', category: 'frontend' },
     { name: 'JavaScript', file: 'js2.svg', category: 'frontend' },
@@ -27,7 +28,6 @@ const techSkills = [
     { name: 'Figma', file: 'figma.svg', category: 'mobile_tools' },
 ];
 
-// función para filtrar las habilidades por categoría
 const skillsByCategory = (categoryKey) => {
   return techSkills.filter(skill => skill.category === categoryKey);
 }
