@@ -12,7 +12,8 @@ const services = ref([
         title: 'Desarrollo Móvil',
         description: 'Transformo tus ideas en aplicaciones móviles fluidas y funcionales para Android e iOS, utilizando tecnologías modernas para una experiencia de usuario nativa.',
         iconPath: "M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3",
-        subServices: ['Aplicaciones Híbridas (Flutter)', 'Conexión con APIs', 'Diseño Responsivo y Nativo']
+        subServices: ['Aplicaciones Híbridas (Flutter)', 'Conexión con APIs', 'Diseño Responsivo y Nativo'],
+        certification: 'Google Play Academy Certified'
     }
 ])
 </script>
@@ -50,6 +51,13 @@ const services = ref([
                         <p class="text-dark-secondary leading-relaxed">
                             {{ service.description }}
                         </p>
+
+                        <div v-if="service.certification" class="mt-5 inline-flex items-center gap-2 px-4 py-2 bg-blue-50 border border-blue-100 rounded-lg text-sm font-bold text-blue-700">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                            </svg>
+                            {{ service.certification }}
+                        </div>
                     </div>
 
                     <div class="flex flex-wrap justify-center gap-2 mt-6 pt-6 border-t border-gray-200">

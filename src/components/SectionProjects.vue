@@ -40,6 +40,17 @@ const techColorMap = {
 
 // definimos los proyectos en array
 const projects = ref([
+{
+    title: 'Wire Flow VE - Instaladores',
+    description:
+      'Herramienta móvil diseñada para técnicos instaladores de puntos de recarga de vehículos eléctricos (VE). Optimiza flujos de trabajo, gestión de tareas y reportes de instalación en terreno.',
+    role: 'Desarrollador Móvil',
+    technologies: ['Flutter', 'Dart', 'SQLite'], 
+    imageUrl: '/asset/images/banner-wireflowve.png', 
+    repoUrl: 'https://github.com/ElTapiaGit/Wire-Flow-VE-electrolineras.git', 
+    demoUrl: '', 
+    status: 'En prueba cerrada' 
+  },
   {
     title: 'Finance Local - Finanzas Personales',
     description:
@@ -68,7 +79,7 @@ const projects = ref([
     role: 'Desarrollador Full Stack',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'PostgreSQL', 'WebSocket'],
     imageUrl: '/asset/images/proyect-chat.webp',
-    repoUrl: 'https://github.com/ElTapiaGit/FrontendFlutter',
+    repoUrl: 'https://github.com/ElTapiaGit/RetoChat.git',
     status: 'En desarrollo',
   },
   {

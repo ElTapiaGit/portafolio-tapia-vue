@@ -22,7 +22,7 @@
                         Quién Soy
                     </h3>
                     <p class="text-dark-secondary leading-relaxed">
-                        Soy Ingeniero en Sistemas egresado de la Universidad Latinoamericana, 
+                        Soy Ingeniero en Sistemas egresado de la Universidad Latinoamericana en Cochabamba, 
                         con una pasión innata por la tecnología desde niño. 
                         Hoy canalizo esa pasión en el desarrollo de <strong>soluciones funcionales</strong> y centradas en el usuario.
                     </p>
@@ -44,7 +44,7 @@
                         Me especializo en <strong>Desarrollo Full Stack</strong> y estoy encaminado hacia la seguridad informática. 
                         Me considero una persona responsable, colaborativa y con gran adaptabilidad a nuevos entornos.
                     </p>
-                    <p class="text-dark-secondary leading-relaxed mt-4">
+                    <p class="text-dark-secondary leading-relaxed mt-4 mb-8">
                         Me gusta aprender constantemente y trabajar en proyectos que tengan un impacto real.
                         Mi objetivo es simple: <strong>resolver problemas complejos</strong> con código limpio y eficiente.
                     </p>
